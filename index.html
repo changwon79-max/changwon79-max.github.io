@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>소로티의 작은 별들</title>
+<meta name="claude:search" content="우간다 소로티에서 교회와 학교를 섬기는 이창원·박신화 선교사 소개 홈페이지. 밤하늘에 학교 모양 별자리가 있고, 별을 누르면 아멘기독학교 이야기가 열린다. 사역 소개, 발자취, 기도제목 복사, 결연 문의 글 복사가 있는 한 장짜리 선교 랜딩페이지.">
+<meta name="description" content="우간다 소로티, 아멘기독학교 열 개 반 가운데 다섯 반이 결연을 기다립니다. 이창원·박신화 선교사.">
+<meta property="og:title" content="소로티의 작은 별들 | 이창원·박신화 선교사">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://changwon79-max.github.io/">
+<meta property="og:image" content="https://changwon79-max.github.io/img/church.jpg">
+<meta property="og:description" content="아직 켜지지 않은 별이 다섯 개 있습니다.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&display=swap">
+<style>
+/* 색은 아멘복음교회 예배당에서: 벽 노랑, 벽 청회색(밤), 지붕 빨강 */
+:root{--night:#0f2a36;--deep:#091c25;--wall:#f7e8b8;--roof:#c4283f;--star:#ffeeb0;--ink:#17303a}
+*{box-sizing:border-box;min-width:0}
+html{font-size:18px;scroll-padding-top:76px;scroll-behavior:smooth}html.big{font-size:21px}
+body{margin:0;background:var(--night);color:var(--ink);color-scheme:light;font:1rem/1.75 -apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3{font-family:Hahmlet,"Nanum Myeongjo",serif;font-weight:700;line-height:1.3;margin:0;text-wrap:balance}
+h2{font-size:clamp(1.6rem,4.4vw,2.5rem);margin-bottom:.6em}h3{font-size:1.2rem}
+p{margin:0 0 1em;max-width:34em}small{font-size:.8rem;line-height:1.6;display:block}
+img{display:block;width:100%}
+.band{padding:clamp(52px,7vw,100px) max(5vw,18px)}.in{max-width:1120px;margin:auto}
+.dark{background:var(--night);color:#e9f1ef}.wall{background:var(--wall)}.red{background:var(--roof);color:#fff}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(28px,5vw,72px);align-items:center}
+button,.btn{font:inherit;font-weight:700;cursor:pointer;min-height:48px;padding:.5em 1.2em;border:2px solid currentColor;border-radius:8px;background:none;color:inherit;text-decoration:none;display:inline-flex;align-items:center}
+.fill{background:var(--roof);border-color:var(--roof);color:#fff}
+:focus-visible{outline:3px solid var(--star);outline-offset:3px}.wall :focus-visible{outline-color:var(--roof)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style></head><body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--deep);color:#e9f1ef;display:flex;align-items:center;gap:12px;padding:6px max(5vw,18px)}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1;scrollbar-width:none}
+nav a{flex:none;color:inherit;text-decoration:none;padding:.55em .7em;font-size:.88rem}nav a:hover{text-decoration:underline}
+#big{flex:none;font-size:.82rem;min-height:44px;padding:0 .8em;border-width:1px}
+</style>
+<header><nav aria-label="바로가기"><a href="#school">학교</a><a href="#church">교회</a><a href="#bread">빵과 구제</a><a href="#road">발자취</a><a href="#us">선교사</a><a href="#pray">기도</a><a href="#join">함께하기</a></nav><button id="big" aria-pressed="false">글자 크게</button></header>
+
+<style>
+#top{background:linear-gradient(#0b212c,#184250 72%,#8a4a45);color:#f4f7f2;padding-bottom:0;padding-top:clamp(32px,5vw,64px);overflow:hidden}
+#top h1{font-size:clamp(2.1rem,6.4vw,3.3rem);margin-bottom:.5em}
+.sky{position:relative;height:clamp(270px,36vw,370px);max-width:540px;width:100%;margin:auto}
+.sky svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.sky button{position:absolute;width:52px;height:52px;min-height:0;margin:-26px;padding:0;border:0;border-radius:50%;justify-content:center}
+.sky button svg{position:static;width:22px;height:22px;fill:none;stroke:#b9ced0;stroke-width:1.6}
+.sky .on svg{width:36px;height:36px;fill:var(--star);stroke:none;filter:drop-shadow(0 0 9px #ffe08a)}
+.sky [aria-pressed=true]{box-shadow:0 0 0 2px var(--star)}
+.land{display:block;width:calc(100% + 10vw + 36px);margin:0 calc(-5vw - 18px);height:clamp(120px,19vw,230px)}
+#say{background:var(--deep);color:#f4f7f2;padding:28px max(5vw,18px) 34px}
+#say article{max-width:1120px;margin:auto}#say p{margin:.4em 0 0}#say h3{color:var(--star)}
+.js #say article:not(.now){display:none}
+</style>
+<section id="top" class="band"><div class="in two">
+<div><h1>아직 켜지지 않은<br>별이 다섯 개<br>있습니다</h1>
+<p>우간다 소로티의 아멘기독학교에는 열 개 반이 있습니다. 다섯 반은 한국 교회와 결연을 맺었고, 다섯 반은 기다리고 있습니다.</p>
+<p>이창원·박신화 선교사가 이곳에서 아이들을 섬기고 있습니다.</p>
+<a class="btn fill" href="#join">별 하나 켜기</a></div>
+<div><div class="sky" id="sky"><svg viewBox="0 0 100 100" preserveAspectRatio="none" fill="none" aria-hidden="true"><path d="M31 90H12V48L31 27L50 8" stroke="#ffeeb0" stroke-width="2" vector-effect="non-scaling-stroke"/><path d="M50 8L69 27L88 48V90H31" stroke="#b9ced0" stroke-width="1.5" stroke-dasharray="3 7" vector-effect="non-scaling-stroke"/></svg></div>
+<small style="text-align:center;margin-top:14px">별 하나가 한 반입니다. 별을 눌러 보세요. (2026년 7월 기준)</small></div></div>
+<svg class="land" viewBox="0 0 1200 230" preserveAspectRatio="xMidYMax slice" role="img" aria-label="그림: 밤의 소로티 들판과 불 켜진 예배당, 아카시아 나무">
+<path d="M0 150Q180 105 390 140T800 125T1200 145V230H0Z" fill="#4b3a41"/>
+<path d="M0 185Q300 160 620 182T1200 172V230H0Z" fill="#091c25"/>
+<g fill="#091c25"><path d="M452 120L492 78L690 104L735 130H728V188H462V126Z"/><path d="M489 80V54H493V80ZM482 61H500V65H482Z"/><path d="M425 146L455 118L520 146H512V188H432V146Z"/>
+<path d="M905 186Q912 140 900 104L909 104Q916 124 922 128Q930 112 946 100L951 105Q930 128 926 186Z"/><path d="M822 104Q842 78 880 82Q905 60 945 74Q990 68 1012 100Q980 112 920 106Q860 114 822 104Z"/>
+<path d="M205 190Q209 160 202 138H208Q216 160 215 190Z"/><path d="M150 140Q168 118 200 122Q240 114 262 138Q232 148 205 143Q172 148 150 140Z"/></g>
+<g fill="#ffdf8c"><path d="M460 188V166Q472 152 484 166V188Z"/><path d="M545 146h16v22h-16zM580 146h16v22h-16zM615 146h16v22h-16zM665 146h16v22h-16z"/></g></svg></section>
+<section id="say" aria-live="polite">
+<article class="now"><h3>아침마다 예배로 문을 엽니다</h3><p>아이들은 매일 아침 예배드리고 성경을 외운 뒤 수업을 시작합니다. 믿음이 자라면서 공부도 눈에 띄게 좋아졌습니다.</p></article>
+<article><h3>학교에서 밥을 먹습니다</h3><p>무료급식과 장학 지원은 이 학교를 받치는 한 축입니다. 라이프오브더칠드런과 8년째 함께하고 있습니다.</p></article>
+<article><h3>첫 7학년 졸업생이 나왔습니다</h3><p>2018년에 문을 연 학교가 2026년에 처음으로 7학년 졸업생을 냈습니다. 초등졸업시험을 앞두고는 온 학교가 함께 기도했습니다.</p></article>
+<article><h3>플루트 소리가 들립니다</h3><p>아이들은 음악도 배웁니다. 교실에서는 플루트를 연습하는 소리가 들려옵니다.</p></article>
+<article><h3>집까지 찾아갑니다</h3><p>결연한 아이들의 가정을 방문해 어떻게 지내는지 살핍니다. 학기를 열기 전에는 교사들이 모여 상담교육을 받습니다.</p></article>
+<article><h3>이 별은 아직 기다리고 있습니다</h3><p>결연이 이어지면 이 반 아이들도 학비 걱정으로 공부를 멈추지 않을 수 있습니다. <a href="#join" style="color:var(--star)">이 별을 켜는 방법 보기</a></p></article>
+</section>
+
+<style>
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:24px;margin:36px 0 0}
+.nums b{font:700 clamp(2.2rem,6vw,3.4rem)/1.1 Hahmlet,serif;display:block;color:var(--roof)}.nums span{font-size:.92rem}
+</style>
+<section id="school" class="band wall"><div class="in"><h2>공부가 멈추지 않도록 지키는 학교</h2>
+<div class="two" style="align-items:start"><p>소로티는 수도 캄팔라에서 북동쪽으로 여섯 시간을 달려야 닿습니다. 뜨거운 모래바람이 부는 이 땅에서 테소와 쿠맘 부족이 살아갑니다. 무너진 가정에 홀로 남은 아이가 많고, 말라리아는 지금도 생명을 앗아 갑니다.</p>
+<p>아멘기독학교는 그런 아이들을 위해 2018년에 문을 열었습니다. 유치원에서 7학년까지 한곳에서 배웁니다. 베들레헴교회 성도들이 모아 보낸 영어책과 노트북은 교실과 도서관에서 쓰이고 있습니다.</p></div>
+<div class="nums"><div><b>약 300명</b><span>배우는 학생</span></div><div><b>10개 반</b><span>유치원~7학년</span></div><div><b>5개 반</b><span>결연을 기다리는 반</span></div></div>
+<small style="margin-top:18px">학생 수는 2026년 11월, 반 수와 결연 현황은 2026년 7월 기준입니다.</small></div></section>
+
+<style>
+#church{padding-top:0;padding-inline:0}#church img{height:clamp(260px,46vw,600px);object-fit:cover;object-position:35% 60%}
+#church .in{padding-top:clamp(36px,5vw,64px);width:min(100% - max(10vw,36px),1120px)}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:32px}.three>div{border-top:3px solid var(--star);padding-top:16px}.three p{margin:.5em 0 0}
+</style>
+<section id="church" class="band dark"><img src="img/church.jpg" alt="붉은 지붕과 노란 벽의 아멘복음교회 예배당, 앞마당에 꽃이 피어 있다"><div class="in"><h2>덤불뿐이던 땅에서 세 번째 교회까지</h2>
+<div class="three"><div><h3>아멘복음교회</h3><p>2017년, 덤불을 걷어 내고 세웠습니다. 성경공부 모임이 주일학교가 되고, 빌린 장소가 지금의 예배당이 되었습니다.</p></div>
+<div><h3>아라파이복음교회</h3><p>2025년, 훈련받은 현지 리더들과 함께 개척했습니다. 가건물에서 어린이 150명, 어른과 청소년 50명이 예배드립니다. (2026년 11월)</p></div>
+<div><h3>대학 선교 교회</h3><p>소로티 대학 앞에 땅을 마련하고 부지를 정리해 두었습니다. 대학생과 청소년을 위한 교회와 센터를 세우려고 합니다.</p></div></div>
+<p style="margin:40px 0 0">두 교회의 2026년 말씀은 마가복음 10장 45절입니다. 받는 데 익숙해진 이 땅에서 교회는 이렇게 다짐했습니다. <strong>“섬김을 받지 말고 주자.”</strong></p></div></section>
+
+<style>#bread{padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr))}#bread img{height:100%;min-height:300px;object-fit:cover}#bread>div{padding:clamp(40px,6vw,88px) max(5vw,18px)}#bread p:last-child{margin:0}</style>
+<section id="bread" class="band red"><img src="img/bread.jpg" loading="lazy" alt="나무 선반에 놓인 철판마다 갓 구운 둥근 빵이 가득하다"><div><h2>한 손엔 복음, 한 손엔 빵</h2>
+<p>코로나로 교회와 학교가 2년 넘게 문을 닫았습니다. 그때 시작한 구제와 직업훈련, 무료 진료가 지금까지 이어집니다.</p>
+<p><strong>빵공장.</strong> 구운 빵을 복음과 함께 나눕니다. 2026년에는 지구촌나눔재단과 함께 캅초라에 제2빵공장을 열었습니다.</p>
+<p><strong>직업훈련.</strong> 청년들이 스스로 설 수 있도록 목공과 제빵을 중심으로 가르칩니다.</p>
+<p><strong>검사소와 나눔.</strong> 말라리아를 일찍 찾아 치료를 돕고, 어려운 가정에 식량과 돼지를 나눕니다.</p>
+<p><strong>성경.</strong> 지역 교회에 성경을 보급하고 말씀 세미나와 어린이 성경캠프를 엽니다.</p></div></section>
+
+<style>#road ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:28px 48px}#road li{display:grid;grid-template-columns:4.2em 1fr;align-items:baseline}#road b{font:700 1.4rem/1.3 Hahmlet,serif;color:var(--roof)}</style>
+<section id="road" class="band wall"><div class="in"><h2>소로티에서 보낸 13년</h2><ol>
+<li><b>2013</b><span>12월, 우간다에 도착했습니다. 물도 전기도 없는 곳이었습니다.</span></li>
+<li><b>2017</b><span>아멘복음교회를 세웠습니다.</span></li>
+<li><b>2018</b><span>아멘기독학교가 문을 열었습니다.</span></li>
+<li><b>2023</b><span>아멘복음교회 새 예배당을 완공했습니다.</span></li>
+<li><b>2025</b><span>아라파이복음교회를 개척하고 유치원 교실을 새로 지었습니다.</span></li>
+<li><b>2026</b><span>학교의 첫 7학년 졸업생을 보냈습니다.</span></li></ol></div></section>
+
+<style>#us blockquote{margin:0;font:500 clamp(1.25rem,3vw,1.7rem)/1.65 Hahmlet,serif}</style>
+<section id="us" class="band dark"><div class="in two"><blockquote>“진짜 싸움은 현지인과의 싸움이 아니라 ‘나 자신과의 싸움’이었던 것입니다.”</blockquote>
+<div><h2>이창원·박신화 선교사</h2>
+<p>저희는 GMS(대한예수교장로회 합동) 소속으로, 행복한베들레헴교회의 파송을 받아 일합니다.</p>
+<p>선교지에서는 되는 것도 없고, 안 되는 것도 없습니다. 처음에는 하루하루가 두려웠는데, 이제는 하나님이 어떻게 뒤집으실지 기대가 됩니다.</p>
+<p>가끔은 ‘내가 이러려고 왔나’ 싶은 날도 있습니다. 그럴 때 저희는 테소 말로 외칩니다. <strong style="color:var(--star)">에조쿠나!</strong> 모든 것이 좋습니다, 모든 것이 은혜입니다.</p></div></div></section>
+
+<style>#prayers{margin:0 0 28px;padding-left:1.3em;max-width:38em}#prayers li{margin-bottom:.8em;padding-left:.3em}#prayers li::marker{color:var(--roof);font-weight:700}.row{display:flex;flex-wrap:wrap;gap:12px}</style>
+<section id="pray" class="band wall"><div class="in"><h2>이렇게 기도해 주세요</h2><ol id="prayers">
+<li>아멘기독학교의 남은 다섯 반이 결연되고, 교사들이 말씀과 사랑으로 아이들을 가르치게 해 주세요.</li>
+<li>받는 데 익숙한 성도들이 스스로 서고 나누는 믿음으로 자라게 해 주세요.</li>
+<li>아라파이복음교회 예배당과 대학 선교 교회 건축의 길을 열어 주세요.</li>
+<li>말라리아 검사소에 약품과 운영비가 채워지게 해 주세요.</li>
+<li>저희 가정의 몸과 마음을 지켜 주세요.</li></ol>
+<div class="row"><button class="fill" data-copy="pray">기도제목 복사하기</button><a class="btn" id="wa" href="https://wa.me/">WhatsApp으로 나누기</a></div></div></section>
+
+<style>#join ul{list-style:none;margin:0;padding:0}#join li{padding:18px 0;border-bottom:1px solid #ffffff38}#join li p{margin:.2em 0 0}#msg{display:block;width:100%;font:inherit;color:var(--ink);background:#fffaf0;border:0;border-radius:8px;padding:16px;min-height:330px;margin:8px 0 14px;resize:vertical}</style>
+<section id="join" class="band dark"><div class="in"><h2>별 하나를 함께 켜 주세요</h2><div class="two" style="align-items:start">
+<ul><li><h3>한 반 결연</h3><p>지금 가장 필요한 일입니다. 다섯 반이 정기 후원자와 교회를 기다립니다.</p></li>
+<li><h3>영어책과 노트북</h3><p>학교와 대학·청소년 사역에 함께 쓰입니다.</p></li>
+<li><h3>진료소 약품과 운영비</h3><p>말라리아와 주요 질병을 일찍 찾아 치료를 돕습니다.</p></li>
+<li><h3>교회 건축</h3><p>아라파이복음교회와 대학 선교 교회를 준비하고 있습니다.</p></li></ul>
+<div><label for="msg"><h3>문의 글</h3></label><p>고쳐 쓰신 뒤 복사해서, 이 페이지를 받으신 카톡이나 행복한베들레헴교회로 보내 주세요. 후원 방법은 개별로 안내해 드립니다.</p>
+<textarea id="msg">이창원·박신화 선교사님, 안녕하세요.
+«소로티의 작은 별들»을 보고 연락드립니다.
+아멘기독학교 결연에 함께하고 싶습니다. 방법을 알려 주세요.
+
+이름:
+교회:
+연락처:</textarea>
+<button class="fill" data-copy="msg">문의 글 복사하기</button><small style="margin-top:12px">이 페이지는 입력하신 내용을 저장하거나 보내지 않습니다.</small></div></div></div></section>
+<footer class="band" style="background:var(--deep);color:#e9f1ef;padding-block:40px"><div class="in"><p style="margin:0">에얄라마 너이, 정말 고맙습니다.</p><small>우간다 소로티 · 이창원·박신화 선교사 · 2026년 12월</small></div></footer>
+<style>@media print{html{font-size:12px}header,#say a,.btn,button:not(.sky button),#msg,#join .two>div,.land{display:none!important}.band{padding:14px 0!important}body,.band,#say{background:#fff!important;color:#000!important}#say article{display:block!important}#say article:last-child{display:none!important}#say h3{color:#000}.sky{height:170px;max-width:260px}#church img,#bread img{height:170px;min-height:0}section{break-inside:avoid}}</style>
+<script>{
+const $=i=>document.getElementById(i),P=[[31,90],[12,90],[12,48],[31,27],[50,8],[69,27],[88,48],[88,90],[69,90],[50,90]],A=[...document.querySelectorAll('#say article')];
+document.documentElement.classList.add('js');
+$('sky').insertAdjacentHTML('beforeend',P.map(([x,y],i)=>`<button class="${i<5?'on':''}" style="left:${x}%;top:${y}%" aria-pressed="${!i}" aria-label="${i<5?'켜진 별: '+A[i].querySelector('h3').textContent:'기다리는 별 '+(i-4)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5l3 7.2 7.8.6-6 5 1.900 7.600L12 17.800l-6.700 4.100 1.900-7.600-6-5 7.800-.6z"/></svg></button>`).join(''));
+const S=[...$('sky').querySelectorAll('button')];
+S.forEach((b,i)=>b.onclick=()=>{S.forEach(s=>s.setAttribute('aria-pressed',s===b));A.forEach((a,j)=>a.classList.toggle('now',j===Math.min(i,5)));const r=$('say').getBoundingClientRect();if(r.top>innerHeight-140)$('say').scrollIntoView({block:'end'})});
+$('big').onclick=e=>e.target.setAttribute('aria-pressed',document.documentElement.classList.toggle('big'));
+const pray='[소로티의 작은 별들: 이창원·박신화 선교사 기도제목]\n'+[...document.querySelectorAll('#prayers li')].map((l,i)=>`${i+1}. ${l.textContent}`).join('\n');
+$('wa').href='https://wa.me/?text='+encodeURIComponent(pray);
+document.querySelectorAll('[data-copy]').forEach(b=>{const o=b.textContent;b.onclick=async()=>{const t=b.dataset.copy==='msg'?$('msg').value:pray;let ok=1;try{await navigator.clipboard.writeText(t)}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();ok=document.execCommand('copy');a.remove()}b.textContent=ok?'복사했습니다':'복사가 안 됩니다. 글을 길게 눌러 주세요';setTimeout(()=>b.textContent=o,2500)}});
+}</script>
+</body></html>
